@@ -97,6 +97,10 @@ https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/
 9. **Set Virtual Monitor Resolution:**
    - Use Looking Glass to set the resolution of the virtual display as needed.
 
+10. **Set Mouse Settings
+   - To fix the annoying mouse leaving the screen we have to disable mouse acceleration.
+   - Navigate to Start > Settings > Devices > Mouse. Choose Additional mouse options > Pointer Options > and uncheck Enhance pointer precision. 
+ 
 ---
 
 **Note:** Ensure to follow the steps carefully, and it's recommended to have administrative privileges while performing these actions. This documentation aims to address the issue of Spice server contact failure with Looking Glass on Windows 10 and 11 due to the absence of a physical monitor.
