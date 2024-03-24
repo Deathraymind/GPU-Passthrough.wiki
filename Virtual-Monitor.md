@@ -22,8 +22,9 @@ When using Looking Glass with Windows 10 or 11, users may encounter a bug where 
 
 4. **Configure Options:**
    - Open the `options.txt` file and add the following lines:
-     ```
-     1
+
+```plaintext
+1
 #lines beginning with "#" are ignored (comment)
 #the first line must be a positive integer (small number (<5) is recommended)), NOT comment
 #(currently) the location of this file must be "C:\IddSampleDriver\option.txt" (hard-coded)
@@ -63,7 +64,9 @@ When using Looking Glass with Windows 10 or 11, users may encounter a bug where 
 5120, 2880, 60
 6016, 3384, 60
 7680, 4320, 60
-     ```
+```
+
+This file should be created as `C:\IddSampleDriver\options.txt` with the provided content.
 
 5. **Install the Virtual Display Driver:**
    - Open Device Manager.
