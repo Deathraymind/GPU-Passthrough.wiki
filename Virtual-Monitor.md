@@ -68,6 +68,12 @@ When using Looking Glass with Windows 10 or 11, users may encounter a bug where 
 
 This file should be created as `C:\IddSampleDriver\options.txt` with the provided content.
 
+Then run this in CMD
+```
+cd C:/IddSampleDriver
+CertMgr.exe /add IddSampleDriver.cer /s /r localMachine root
+```
+
 5. **Install the Virtual Display Driver:**
    - Open Device Manager.
    - Click on any device and then click on "Action" in the top panel.
