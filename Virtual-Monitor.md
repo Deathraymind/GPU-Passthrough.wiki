@@ -70,8 +70,8 @@ This file should be created as `C:\IddSampleDriver\options.txt` with the provide
 
 Then run this in CMD
 ```
-cd C:/IddSampleDriver
-CertMgr.exe /add IddSampleDriver.cer /s /r localMachine root
+cd C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64
+CertMgr.exe /add C:\IddSampleDriver\IddSampleDriver.cer /s /r localMachine root
 ```
 
 5. **Install the Virtual Display Driver:**
