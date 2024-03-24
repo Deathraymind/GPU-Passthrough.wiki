@@ -73,7 +73,8 @@ Then run this in CMD
 cd C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64
 CertMgr.exe /add C:\IddSampleDriver\IddSampleDriver.cer /s /r localMachine root
 ```
-
+If that CertMgr.exe does not exist download the windows 10 sdk download page. 
+https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/
 5. **Install the Virtual Display Driver:**
    - Open Device Manager.
    - Click on any device and then click on "Action" in the top panel.
