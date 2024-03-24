@@ -97,7 +97,7 @@ https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/
 9. **Set Virtual Monitor Resolution:**
    - Use Looking Glass to set the resolution of the virtual display as needed.
 
-10. **Set Mouse Settings
+10. **Set Mouse Settings:**
    - To fix the annoying mouse leaving the screen we have to disable mouse acceleration.
    - Navigate to Start > Settings > Devices > Mouse. Choose Additional mouse options > Pointer Options > and uncheck Enhance pointer precision. 
  
