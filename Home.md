@@ -141,7 +141,7 @@ sudo nano /etc/tmpfiles.d/10-looking-glass.conf
 Add:
 
 ```bash
-f /dev/shm/looking-glass 0660 bowyn qemu -
+f /dev/shm/looking-glass 0660 bowyn kvm -
 ```
 
 Make sure to run:
